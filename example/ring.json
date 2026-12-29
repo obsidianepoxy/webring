@@ -1,0 +1,16 @@
+{
+  "name": "the small web ring",
+  "id": "the-small-web-ring",
+  "members": [
+    {
+      "name": "DNS lookup",
+      "url": "https://obsidianepoxy.github.io/dig",
+      "about": "a dns terminal"
+    },
+    {
+      "name": "Weather station",
+      "url": "https://obsidianepoxy.github.io/teletype",
+      "about": "a weather bulletin"
+    }
+  ]
+}
